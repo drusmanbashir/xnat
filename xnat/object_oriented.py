@@ -18,6 +18,9 @@ from label_analysis.utils.helpers import get_labels
 from pydicom import dcmread
 from tqdm.auto import tqdm
 from utilz.stringz import cleanup_fname, info_from_filename
+from utilz.stringz import str_to_path
+from utilz.fileio import load_xml, load_yaml, maybe_makedirs
+
 
 tr = ipdb.set_trace
 import errno
@@ -31,7 +34,6 @@ from bs4.element import Tag
 from fastcore.basics import GetAttr
 from pyxnat import Interface
 from pyxnat.core.resources import Experiment, Scan, Subject
-from utilz.fileio import load_xml, load_yaml, maybe_makedirs, str_to_path
 
 from xnat.helpers import readable_text
 

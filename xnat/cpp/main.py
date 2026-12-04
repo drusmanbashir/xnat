@@ -8,11 +8,12 @@ import itk
 from dicom_utils.helpers import dcm_segmentation
 from label_analysis.utils.utils import fix_slicer_labelmap, get_metadata, thicken_nii
 from tqdm import tqdm
-from utilz.fileio import maybe_makedirs
 
 from xnat.helpers import collate_nii_foldertree
 from xnat.object_oriented import *
 from xnat.object_oriented import Subj
+from utilz.fileio import maybe_makedirs
+
 
 # %%
 if __name__ == '__main__':

@@ -2,6 +2,9 @@
 import os
 
 import pandas as pd
+from utilz.stringz import dec_to_str
+from utilz.fileio import load_file, load_xml
+
 try:
     from pydicom.filereader import read_dicomdir
 except ImportError:
@@ -20,10 +23,9 @@ from pathlib import Path
 from bs4 import BeautifulSoup as BS
 from pyxnat import Interface
 
-from utilz.helpers import dec_to_str, find_matching_fn, pp
+from utilz.helpers import find_matching_fn, pp
 central = Interface(server='http://localhost:8080/xnat-web-1.8.8', user='admin', password='admin')
 subject_id = 'your_subject_id'
-from utilz.fileio import load_file, load_xml
 custom_tags = ['tag1', 'tag2', 'tag3']
 # %%
 

@@ -1,5 +1,7 @@
 # %%
 import shutil
+from utilz.fileio import maybe_makedirs
+
 try:
     from itk import image
 except Exception:
@@ -11,7 +13,6 @@ import ipdb
 from xnat.object_oriented import Proj, upload_nii_nodesc
 from utilz.imageviewers import ImageMaskViewer, view_sitk
 
-from utilz.fileio import maybe_makedirs
 from utilz.helpers import chunks, find_matching_fn
 from utilz.stringz import strip_extension
 tr = ipdb.set_trace
